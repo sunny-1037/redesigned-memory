@@ -1,0 +1,14 @@
+{
+    id: 1,
+    title: "Your Item Name",
+    category: "dresses", // tops, bottoms, dresses, outerwear, shoes, accessories
+    size: "M",
+    gender: "women", // women, men, unisex  
+    price: 35.00,
+    originalPrice: 85.00,
+    brand: "Brand Name",
+    condition: "Excellent", // New, Like New, Excellent, Very Good, Good
+    description: "Item description",
+    image: "filename.jpg",
+    tags: ["keyword1", "keyword2"]
+}
